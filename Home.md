@@ -7,7 +7,7 @@ Body zachrany CR
 pie title Body záchrany v OSM
 
     "Chybějící body" : 1728
-    "Body záchrany v OSM" : 111
+    "Body záchrany v OSM" : 2
     "Body s problémovou REF hodnotou" : 1
 
 ```
