@@ -8,9 +8,9 @@ pie title Body záchrany v OSM
 
     "Chybějící body" : 1728
     "Body záchrany v OSM" : 443
-    "Body s problémovou REF hodnotou" : 1
+    "Body s problémovou REF hodnotou" : 16
 
 ```
     "Chybějící body" : 1728
     "Body záchrany v OSM" : 443
-    "Body s problémovou REF hodnotou" : 1
+    "Body s problémovou REF hodnotou" : 16
